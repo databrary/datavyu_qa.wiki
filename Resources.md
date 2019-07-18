@@ -1,7 +1,8 @@
 # Resources
 
-## Videos
-- Counter Videos [here](https://nyu.box.com/s/0cwnq5uslk20e7ajzb4if4tduvqwz80v).
+## Samples
+- **Video**: Counter Videos [here](https://drive.google.com/file/d/1C0TCsBq99uD0qnpB1unPpCs5TowqzMk3/view?usp=sharing).
+- **OPF Files**: [Coding Example](http://www.datavyu.org/user-guide/_downloads/DatavyuSample.zip)
 
 ## Playback Speeds 
 | Rate Sequence |
