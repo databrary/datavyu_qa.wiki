@@ -1,7 +1,10 @@
 # Resources
 
 ## Samples
-- **Video**: Counter Videos [here](https://drive.google.com/file/d/1C0TCsBq99uD0qnpB1unPpCs5TowqzMk3/view?usp=sharing).
+- **Video**: 
+   * Counter Video (no Audio) [here](http://www.datavyu.org/releases_pre/resources/counter.mp4).
+   * Video (with audio) [here](hhttp://www.datavyu.org/releases_pre/resources/Nature_30fps_1080p.mp4).
+
 - **OPF Files**: [Coding Example](http://www.datavyu.org/user-guide/_downloads/DatavyuSample.zip)
 
 ## Playback Speeds 
